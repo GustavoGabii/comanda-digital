@@ -76,4 +76,5 @@ Fonte editável do diagrama: [Mermaid](docs/DER_Comanda_Digital.mmd). O DER repr
 - `compose.yaml`, `Dockerfile`, `backend/Dockerfile`, `deploy/`: imagens e configuração Nginx.
 - `PROJECT_CONTEXT.md`: contexto detalhado e próximos passos.
 
-Não há URL pública de produção ainda; não publique links até realizar e validar o deploy.
+Não há URL pública de produção ainda; não publique links até realizar o deploy.
+
